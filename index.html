@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Tùng Lâm</title>
+    <style>
+        /* Reset cơ bản */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #87CEEB, #00BFFF); /* xanh da trời gradient */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        .container {
+            background: rgba(0,0,0,0.6);
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 500px;
+            text-align: center;
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin: 8px 0;
+        }
+
+        a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            background-color: #1E90FF; /* màu bóng đá */
+            padding: 10px 20px;
+            border-radius: 8px;
+            display: inline-block;
+            margin-top: 15px;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        a:hover {
+            background-color: #104E8B;
+            transform: scale(1.05);
+        }
+
+        /* Hiệu ứng bóng đá bay */
+        .ball {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background: radial-gradient(circle at 20% 20%, #fff, #000 70%);
+            border-radius: 50%;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0); }
+            25% { transform: translate(150px, -100px); }
+            50% { transform: translate(-150px, -200px); }
+            75% { transform: translate(100px, -150px); }
+            100% { transform: translate(0, 0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="lam.jpg" alt="Trần Tùng Lâm">
+        <h1>Trần Tùng Lâm</h1>
+        <p>Ngày sinh: 17/10/2008</p>
+        <p>Trường: THPT Nguyễn Bính - Lớp 12A1</p>
+        <p>Sở thích: Đá bóng, ham học hỏi</p>
+        <a href="https://www.facebook.com/share/1DAaFtxAUx/" target="_blank">Facebook</a>
+    </div>
+
+    <!-- Bóng đá bay -->
+    <div class="ball" style="top:10%; left:10%; animation-duration:5s;"></div>
+    <div class="ball" style="top:80%; left:20%; animation-duration:7s;"></div>
+    <div class="ball" style="top:50%; left:70%; animation-duration:6s;"></div>
+</body>
+</html>
